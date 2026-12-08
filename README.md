@@ -1,4 +1,6 @@
 # Detecting-steganography-with-tools-like-StegExpose-analyzing-file-signatures
+# Name : Priyadarshini K
+# Reg No : 212224100046
 ## AIM:
 To detect hidden data using steganography detection tools like StegExpose and analyze file signatures for authenticity and manipulation.
 ## Requirements:
@@ -46,6 +48,11 @@ java -jar StegExpose.jar suspect.jpg
 ```
 ## OUTPUT:
 List of Images with Steganography Detection Scores and File Signature Details
+<img width="2170" height="725" alt="image" src="https://github.com/user-attachments/assets/1c978784-b07d-4f8e-ba53-a217f08c6940" />
+
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/5cc7c18e-389d-40f7-b1b0-c0b495a36fa9" />
+
+<img width="1409" height="1117" alt="image" src="https://github.com/user-attachments/assets/bdad96cc-50ac-4cce-bb20-2d9f2a864d88" />
 
 ## RESULT:
 Hidden data was successfully detected and file signatures were analyzed for irregularities.
